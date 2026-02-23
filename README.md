@@ -1,8 +1,8 @@
-cd# GCET Notes Platform 📚
+GCET Notes Platform 
 
 A modern, animated MERN stack platform for sharing and accessing educational notes with an intuitive interface and powerful features.
 
-## ✨ Features
+##  Features
 
 - 🎨 **Modern Design** - Inspired by premium portfolio sites with smooth animations
 - 🌓 **Dark/Light Mode** - Blue-black dark theme & blue-white light theme
@@ -36,8 +36,8 @@ A modern, animated MERN stack platform for sharing and accessing educational not
 - Multer (File uploads)
 - Bcrypt
 - CORS
-
-## 📁 Project Structure
+- 
+##  Project Structure
 
 ```
 gcetnotes-platform/
@@ -64,7 +64,7 @@ gcetnotes-platform/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v16 or higher)
